@@ -133,6 +133,7 @@
 | [ContextMenuMgr](https://github.com/PLFJY/ContextMenuMgr)                              | Windows右键菜单管理工具具                                                     |
 | [UniGetUI](https://github.com/Devolutions/UniGetUI)                                    | 软件管理器，可连接GitHub账号备份软件列表                                      |
 | [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager)                 | GitHub收藏管理器                                                              |
+| [Lertaro](https://github.com/Lertaro/Lertaro)                                          | 文件搜索工具，everything的现代化替代                                          |
 
 ---
 
